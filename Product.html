@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri-India | Marketplace</title>
+    <link rel="stylesheet" href="product.css">
+    <body>
+    <header>
+        <div id="nav">
+            <img src="logo.png" alt="Agri-India Logo">
+            <h1>Agri-India</h1>
+        </div>
+        <div id="tags">
+            <nav>
+                <ul>
+                    <li><h2><a href="index.html">Home</a></h2></li>
+                    <li><h2><a href="#products">Products</a></h2></li>
+                    <li><h2><a href="index.html">About Us</a></h2></li>
+                    <li><h2><a href="index.html">Contact Us</a></h2></li>
+                </ul>
+            </nav>
+        </div>
+        <div id="cart-icon">
+            <a href="cart.html">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+    
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Welcome to Agri-India</h2>
+            <p>Buy and Sell Fresh Fruits, Vegetables, and Grains Directly from Farmers!</p>
+            <a href="#products" class="btn">Explore Marketplace</a>
+        </div>
+        <img src="farmer.webp" alt="Farmer Image" class="farmer-img">
+    </section>
+
+    <!-- Filter Section -->
+    <section id="filter">
+        <input type="text" id="search-input" placeholder="Search for products...">
+        <div class="category-filter">
+            <button class="filter-btn" data-category="all">All</button>
+            <button class="filter-btn" data-category="fruits">Fruits</button>
+            <button class="filter-btn" data-category="vegetables">Vegetables</button>
+            <button class="filter-btn" data-category="grains">Grains</button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <h2>Our Products</h2>
+        <div class="product-container">
+            <!-- Product Cards -->
+            <div class="product-card" data-category="fruits">
+                <img src="Apples.jpg" alt="Apples">
+                <h3>Fresh Apples</h3>
+                <p>Price: ₹100/kg</p>
+                <button class="add-to-cart" data-name="Fresh Apple" data-price="100">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="mango.jpg" alt="Mangoes">
+                <h3>Organic Mangoes</h3>
+                <p>Price: ₹150/kg</p>
+                <button class="add-to-cart" data-name="Organic Mangoes" data-price="150">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="bananas-1354785_1920.jpg" alt="Bananas">
+                <h3>Fresh Bananas</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Fresh Bananas" data-price="60">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="pear.png" alt="Pear">
+                <h3>Fresh Pear</h3>
+                <p>Price: ₹160/kg</p>
+                <button class="add-to-cart" data-name="Fresh Pear" data-price="160">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="1200px-Guava_ID.jpg" alt="Guava">
+                <h3>Fresh Guavas</h3>
+                <p>Price: ₹65/kg</p>
+                <button class="add-to-cart" data-name="Fresh Guavas" data-price="65">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="custardapple.webp" alt="CustardApple">
+                <h3>Fresh CusturdApples </h3>
+                <p>Price: ₹100/kg</p>
+                <button class="add-to-cart" data-name="Fresh CusturdApples" data-price="100">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="Watermellon.jpg" alt="Watermellon">
+                <h3>Fresh Watermelons</h3>
+                <p>Price: ₹80/kg</p>
+                <button class="add-to-cart" data-name="Fresh Watermelons" data-price="80">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="green-grapes.jpg" alt="Grapes">
+                <h3>Fresh Green Grapes</h3>
+                <p>Price: ₹80/kg</p>
+                <button class="add-to-cart" data-name="Fresh Green Grapes" data-price="80">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="chikoo.jpg" alt="Chikoo">
+                <h3>Fresh Chikoo</h3>
+                <p>Price: ₹80/kg</p>
+                <button class="add-to-cart" data-name="Fresh Chikoo" data-price="80">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="Pineapple.jpg" alt="Pineapple">
+                <h3>Fresh Pineapple</h3>
+                <p>Price: ₹80/kg</p>
+                <button class="add-to-cart" data-name="Organic Mangoes" data-price="150">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="Papaya.jpg" alt="Papaya">
+                <h3>Fresh Papaya</h3>
+                <p>Price: ₹80/kg</p>
+                <button class="add-to-cart" data-name="Fresh Papaya" data-price="80">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="fruits">
+                <img src="oranges.jpg" alt="Orange">
+                <h3>Fresh Oranges</h3>
+                <p>Price: ₹80/kg</p>
+                <button class="add-to-cart" data-name="Fresh Oranges" data-price="80">Add to Cart</button>
+            </div>
+
+            <!-- Vegetables Category -->
+            <div class="product-card" data-category="vegetables">
+                <img src="tomato.webp" alt="Tomatoes">
+                <h3>Organic Tomatoes</h3>
+                <p>Price: ₹50/kg</p>
+                <button class="add-to-cart" data-name="Organic Tomatoes" data-price="50">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="potatos.jpg" alt="Potatoes">
+                <h3>Fresh Potatoes</h3>
+                <p>Price: ₹50/kg</p>
+                <button class="add-to-cart" data-name="Fresh Potatoes" data-price="50">Add to Cart</button>
+            </div>
+             <div class="product-card" data-category="vegetables">
+                <img src="carrots.jpeg" alt="Carrots">
+                <h3>Organic Carrots</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Organic Carrots" data-price="60">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="Peas.jpg" alt="Peas">
+                <h3>Fresh Peas</h3>
+                <p>Price: ₹55/kg</p>
+                <button class="add-to-cart" data-name="Fresh Peas" data-price="55">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="Ginger.jpg" alt="Ginger">
+                <h3>Clean Ginger</h3>
+                <p>Price: ₹160/kg</p>
+                <button class="add-to-cart" data-name="Clean Ginger" data-price="160">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="garlic.jpg" alt="Garlic">
+                <h3> Fresh Garlic </h3>
+                <p>Price: ₹150/kg</p>
+                <button class="add-to-cart" data-name="Fresh Garlic" data-price="150">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="Brinjal.jpg" alt="Brinjal">
+                <h3>Fresh Brinjal</h3>
+                <p>Price: ₹40/kg</p>
+                <button class="add-to-cart" data-name="Fresh Brinjal" data-price="40">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="Beetroot.jpg" alt="BeetRoot">
+                <h3>Clean BeetRoot</h3>
+                <p>Price: ₹80/kg</p>
+                <button class="add-to-cart" data-name="Clean BeetRoot" data-price="80">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="cucumber.jpg" alt="Cucumber">
+                <h3>Organic Cucumber</h3>
+                <p>Price: ₹75/kg</p>
+                <button class="add-to-cart" data-name="Organic Cucumber" data-price="75">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="Cauliflower.jpg" alt="CauliFlowers">
+                <h3>Fresh CauliFlowers</h3>
+                <p>Price: ₹100/kg</p>
+                <button class="add-to-cart" data-name="Fresh CauliFlowers" data-price="100">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="Capsicum.jpg" alt="Capsicum">
+                <h3>Organic Capsicum</h3>
+                <p>Price: ₹80/kg</p>
+                <button class="add-to-cart" data-name="Organic Capsicum" data-price="80">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="lady-finger.jpg" alt="Lady-Finger">
+                <h3>Fresh Lady-Finger</h3>
+                <p>Price: ₹85/kg</p>
+                <button class="add-to-cart" data-name="Fresh Lady-Finger" data-price="85">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="Coreander.jpg" alt="Coreander">
+                <h3>Fresh Coreander</h3>
+                <p>Price: ₹25/bunch</p>
+                <button class="add-to-cart" data-name="Fresh Coreander" data-price="25">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="Pumpkin.jpg" alt="Pumpkin">
+                <h3>Large Punpkin</h3>
+                <p>Price: ₹40/kg</p>
+                <button class="add-to-cart" data-name="Large Punpkin" data-price="40">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="vegetables">
+                <img src="Fenugreek.jpg" alt="Fenugreek">
+                <h3>Fresh Fenugreek</h3>
+                <p>Price: ₹30/kg</p>
+                <button class="add-to-cart" data-name="Fresh Fenugreek" data-price="30">Add to Cart</button>
+            </div>
+
+            <!-- Grains Category -->
+            <div class="product-card" data-category="grains">
+                <img src="rice.jpg" alt="Rice">
+                <h3>Basmati Rice</h3>
+                <p>Price: ₹90/kg</p>
+                <button class="add-to-cart" data-name="Basmati Rice" data-price="90">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="wheat.jpg" alt="Wheat">
+                <h3>Whole Wheat</h3>
+                <p>Price: ₹35/kg</p>
+                <button class="add-to-cart" data-name="Whole Wheat" data-price="35">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="Jowar.jpg" alt="Jowar">
+                <h3>Organic Jowar</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Organic Jowar" data-price="60">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="masoor-dal-red-lentils.jpg" alt="Masoor Dal">
+                <h3>Organic Masoor Dal</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Organic Masoor Dal" data-price="60">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="MOONG-DAL-1.jpg" alt="Moong Dal">
+                <h3>Moong Dal</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Moong Dal" data-price="60">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="soyabean.jpg" alt="soyabean">
+                <h3>Organic soyabean</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Organic soyabean" data-price="60">BAdd to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="Bajari.jpg" alt="Bajari">
+                <h3>Organic Bajari</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Organic Bajari" data-price="60">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="Sesum.jpg" alt="Sesum">
+                <h3>Organic Sesum</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Organic Sesum" data-price="60">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="Urad Dal.jpg" alt="Urat Dal">
+                <h3>Organic Urat-Dal</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Organic Urat-Dal" data-price="60">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="Ragi.jpg" alt="Ragi">
+                <h3>Organic Ragi</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Organic Ragi" data-price="60">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-category="grains">
+                <img src="Tur Dal.jpg" alt="Tur Dal">
+                <h3>Organic Tur Dal</h3>
+                <p>Price: ₹60/kg</p>
+                <button class="add-to-cart" data-name="Organic Tur Dal" data-price="60">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" required></textarea>
+
+            <button type="submit" class="button">Submit</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Agri-India</h3>
+                <p>Connecting farmers directly with consumers for fresh, high-quality agricultural products across India.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="cart.html">About Us</a></li>
+                    <li><a href="index.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li>Shipping Policy</li>
+                    <li>Return Policy</li>
+                    <li>FAQ</li>
+                    <li>Terms of Service</li>
+                    <li>Privacy Policy</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-phone"></i> +91 123 456 7890</li>
+                    <li><i class="fas fa-envelope"></i> info@agri-india.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Farmer's Market, <br>New Delhi, India</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Agri-India. All rights reserved.</p>
+            <div class="handles">
+                <img src="facebook-color.svg" alt="Facebook">
+                <img src="instagram.svg" alt="Instagram">
+                <img src="twitter.svg" alt="Twitter">
+            </div>
+        </div>
+    </footer>
+
+    <script src="produCt.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,473 @@
+/* CSS Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif; /* Added fallback font */
+}
+
+
+header {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    padding: 15px;
+}
+
+#nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+#nav img {
+    height: 4.5vw;
+    margin-right: 15px; /* Add space between logo and text */
+}
+
+#nav h1 {
+    font-size: 5.5vw;
+    font-weight: 900;
+    margin: 0; /* Remove default margin */
+}
+
+/* Navigation Styles */
+#tags nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#tags nav ul li {
+    margin: 0 15px;
+}
+
+#tags nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#tags nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+
+
+
+/* Variables for consistent theming */
+:root {
+    --primary-color: #132a13;
+    --secondary-color: #254b25;
+    --accent-color: #95c11e;
+    --text-light: #ffffff;
+    --button-color: #4CAF50;
+    --button-hover: #006c05;
+    --card-color: #4f772d;
+    --transition-speed: 0.3s;
+}
+
+/* Body Styles */
+body {
+    line-height: 1.6;
+    background-color: var(--primary-color);
+    overflow-x: hidden;
+}
+
+/* Scrollbar Styles */
+body::-webkit-scrollbar {
+    width: 8px;
+    background: var(--accent-color);
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: var(--text-light);
+    border-radius: 50px;
+}
+
+
+
+header {
+    background-color: var(--secondary-color);
+    color: var(--text-light);
+    padding: 15px;
+    text-align: center;
+}
+
+/* Navigation List Styles */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color var(--transition-speed) ease;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* Hero Section Styles */
+.hero {
+    
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    color: #6ce75c;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 3rem;
+}
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    background-color: #FFD700;
+    color: var(--text-light);
+    padding: 10px 20px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color var(--transition-speed) ease;
+}
+
+.btn:hover {
+    background-color: #a27912;
+}
+
+
+
+
+
+
+.add-to-cart {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: 'Arial', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.add-to-cart:before {
+    content: '🛒';
+    font-size: 18px;
+}
+.add-to-cart:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.add-to-cart:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+
+
+
+
+
+
+
+
+#cart-icon {
+    font-size: 1.5rem;
+}
+
+#cart-icon a {
+    color: white;
+    text-decoration: none;
+}
+
+#cart-count {
+    background-color: #ff6b6b;
+    border-radius: 50%;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.8rem;
+    margin-left: 0.2rem;
+}
+
+
+
+
+/* Filter Section Styles */
+#filter {
+    padding: 20px;
+    text-align: center;
+    background-color: var(--primary-color);
+}
+
+#search-input {
+    padding: 10px;
+    width: 50%;
+    border: 2px solid var(--button-color);
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.filter-btn {
+    padding: 10px;
+    background-color: var(--button-color);
+    color: var(--text-light);
+    border: none;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color var(--transition-speed) ease;
+}
+
+.filter-btn:hover {
+    background-color: var(--button-hover);
+}
+
+/* Products Section Styles */
+.products-section {
+    padding: 50px;
+    text-align: center;
+    background-color: var(--primary-color);
+}
+
+.products-section h2 {
+    margin-bottom: 30px;
+    color: var(--text-light);
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background-color: var(--card-color);
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform var(--transition-speed) ease, 
+                box-shadow var(--transition-speed) ease;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+    color: var(--text-light);
+}
+
+.product-card p {
+    margin-bottom: 10px;
+    color: var(--text-light);
+}
+
+.product-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 30px 30px 30px rgb(0, 0, 0);
+}
+
+#contact {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#contact h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+}
+
+#contact-form {
+    display: grid;
+    gap: 1rem;
+}
+
+#contact-form label {
+    font-weight: bold;
+    color: #34495e;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+#contact-form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.button {
+    background-color: #3498db;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0e456a;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    #contact {
+        margin: 1rem;
+        padding: 1rem;
+    }
+}
+
+/* Footer Styles */
+.footer {
+    background-color: #1a381a;
+    color: #ffffff;
+    padding: 50px 0 20px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 30px;
+    padding-right: 20px;
+}
+
+.footer-section h3 {
+    color: #95c11e;
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer-section p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: #95c11e;
+}
+
+
+
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.contact-info li i {
+    margin-right: 10px;
+    color: #95c11e;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.handles {
+    display: flex;
+    gap: 10px;
+}
+
+.handles img {
+    height: 30px;
+    width: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer-section {
+        flex: 100%;
+        padding-right: 0;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .handles {
+        margin-top: 15px;
+        justify-content: center;
+    }
+}
